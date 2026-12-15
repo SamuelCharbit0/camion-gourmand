@@ -133,3 +133,49 @@ button.actif { background: var(--accent); color: #fff; }
   margin-bottom: 4px;
   font-weight: bold;
 }
+
+
+/* Commande - A1 */
+
+.commande {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #faf6f0;
+  border: 1px solid #e5ddd1;
+  border-radius: 8px;
+}
+
+.commande h2 {
+  margin-bottom: 15px;
+}
+
+.ligne-commande {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5ddd1;
+  font-size: 16px;
+}
+
+.total-commande {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: #a56b35;
+  font-size: 16px;
+}
+
+.commande button {
+  padding: 8px 14px;
+  border: 1px solid #d8b995;
+  border-radius: 20px;
+  background-color: white;
+  color: #a56b35;
+  cursor: pointer;
+}
+
+.commande button:hover {
+  background-color: #f5e9d9;
+}

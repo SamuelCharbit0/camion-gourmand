@@ -1,18 +1,15 @@
-import { useState } from 'react';
 import { formaterPrix } from '../utils/menu.js';
 
-function CartePlat({ plat }) {
+function CartePlat({ plat, quantite, onChangerQuantite }) {
 	const { nom, description, prix, vegetarien, epuise } = plat;
 
-	const [quantite, setQuantite] = useState(0);
-
 	function ajouter() {
-		setQuantite(quantite + 1);
+		onChangerQuantite(quantite + 1);
 	}
 
 	function retirer() {
 		if (quantite > 0) {
-			setQuantite(quantite - 1);
+			onChangerQuantite(quantite - 1);
 		}
 	}
 
