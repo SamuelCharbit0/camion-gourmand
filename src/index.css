@@ -65,3 +65,45 @@ button.actif { background: var(--accent); color: #fff; }
 .quantite { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
 .quantite button { padding: 4px 12px; }
 .quantite .nombre { font-weight: 700; min-width: 20px; text-align: center; }
+
+
+/* Gestion des quantités - F1 */
+
+.quantite {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.quantite button {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid #d8cbb8;
+  border-radius: 50%;
+  background-color: white;
+  color: #b4773d;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.quantite button:hover:not(:disabled) {
+  background-color: #f5e9d9;
+}
+
+.quantite button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.nombre {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  min-width: 10px;
+  text-align: center;
+}
