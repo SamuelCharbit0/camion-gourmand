@@ -1,6 +1,6 @@
 function Recherche({ valeur, onChangerValeur }) {
   return (
-    <input
+    <input className="recherche"
       type="search"
       placeholder="Rechercher un plat…"
       aria-label="Rechercher un plat"
