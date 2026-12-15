@@ -1,8 +1,12 @@
-# Q1
+## Q1
 App                      (aucune prop)
+
 ├─ Entete         nom : string, slogan : string
+
 └─ SectionMenu    titre : string, plats : tableau d'objets plat
+
     └─ CartePlat      plat : objet { id, nom, description, prix (number),vegetarien (boolean), epuise (boolean), categorie }
+
 ## Q2 
 
 Dans App.jsx, on trouve :
@@ -33,7 +37,9 @@ Boissons       2
 
 Dans CartePlat.jsx, on trouve :
 
-```<article className={epuise ? "carte epuise" : "carte"}>``
+```
+<article className={epuise ? "carte epuise" : "carte"}>
+```
 
 La classe dépend de la valeur de epuise.
 
@@ -44,9 +50,12 @@ Sinon, la classe est carte.
 
 Pour les badges :
 
+```
 {vegetarien && <span className="badge badge-vege">Végétarien</span>}
+```
 
-{epuise && <span className="badge badge-epuise">Épuisé</span>}
+```
+{epuise && <span className="badge badge-epuise">Épuisé</span>}```
 
 C'est du rendu conditionnel avec l'opérateur logique &&.
 Si vegetarien vaut true alors le badge Végétarien apparaît.
@@ -67,13 +76,13 @@ Elle permet donc à React de suivre correctement chaque composant créé avec ma
 Après avoir retiré temporairement  'key={id}' dans App.jsx, la console du navigateur affiche l'avertissement suivant : "Each child in a list should have a unique "key" prop." Cela montre que React a besoin de la prop 'key' pour identifier les éléments d'une liste. J'ai ensuite remis 'key={id}'.
 
 
-### Q5
+## Q5
 
 Il faut uniquement modifier le fichier src/data/menu.js pour ajouter le nouveau plat dans le tableau menu, en lui attribuant la catégorie "dessert".
 
 Aucun autre fichier ne doit être modifié, car App.jsx récupère automatiquement les plats selon leur catégorie grâce à filter(). Le titre de la section et le nombre de plats sont également mis à jour automatiquement grâce à plats.length dans SectionMenu.jsx.
 
-### Q6
+## Q6
 
 Je placerais cet état dans le composant App.
 
