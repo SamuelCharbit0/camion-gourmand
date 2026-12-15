@@ -56,6 +56,7 @@ Pour les badges :
 
 ```
 {epuise && <span className="badge badge-epuise">Épuisé</span>}```
+```
 
 C'est du rendu conditionnel avec l'opérateur logique &&.
 Si vegetarien vaut true alors le badge Végétarien apparaît.
