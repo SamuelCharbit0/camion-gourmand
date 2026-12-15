@@ -155,7 +155,7 @@ button.actif { background: var(--accent); color: #fff; }
   align-items: center;
   padding: 10px 0;
   border-bottom: 1px solid #e5ddd1;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .total-commande {
@@ -164,7 +164,7 @@ button.actif { background: var(--accent); color: #fff; }
   margin-top: 15px;
   margin-bottom: 15px;
   color: #a56b35;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .commande button {
@@ -178,4 +178,12 @@ button.actif { background: var(--accent); color: #fff; }
 
 .commande button:hover {
   background-color: #f5e9d9;
+}
+
+.recherche {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d8cbb8;
+  border-radius: 4px;
+  font-size: 16px;
 }
