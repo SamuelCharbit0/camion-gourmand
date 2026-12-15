@@ -8,31 +8,6 @@ function App() {
 	const [vegeSeulement, setVegeSeulement] = useState(false);
 	const [masquerEpuises, setMasquerEpuises] = useState(false);
 
-  const [vegeSeulement, setVegeSeulement] = useState(false);
-
-  const platsVisibles = vegeSeulement
-    ? menu.filter((p) => p.vegetarien)
-    : menu;
-  return (
-    <main>
-      <Entete nom={NOM} slogan={SLOGAN} />
-        <div className="filtres">
-        <button
-          className={vegeSeulement ? "actif" : ""}
-          onClick={() => setVegeSeulement(!vegeSeulement)}
-        >
-          {vegeSeulement ? "Végétarien uniquement" : "Voir tout le menu"}
-        </button>
-      </div>
-       {CATEGORIES.map(({ id, titre }) => (
-        <SectionMenu
-          key={id}
-          titre={titre}
-          plats={platsVisibles.filter((p) => p.categorie === id)}
-        />
-      ))}
-    </main>
-  );
 	const platsAffiches = menu.filter((plat) => {
 		return (
 			(!vegeSeulement || plat.vegetarien) &&
