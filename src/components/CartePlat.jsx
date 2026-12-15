@@ -18,13 +18,19 @@ function CartePlat({ plat }) {
 
 	return (
 		<article className={epuise ? 'carte epuise' : 'carte'}>
-			<h3>{nom}</h3>
-			<p>{description}</p>
-			<p>{formaterPrix(prix)}</p>
+			<div>
+				{vegetarien && (
+					<span className='badge-vegetarien'>Végétarien</span>
+				)}
 
-			{vegetarien && <span>Végétarien</span>}
-			<br />
-			{epuise && <span>Épuisé</span>}
+				{epuise && <span className='badge-epuise'>Épuisé</span>}
+			</div>
+
+			<h3>{nom}</h3>
+
+			<p>{description}</p>
+
+			<p>{formaterPrix(prix)}</p>
 
 			<div className='quantite'>
 				<button onClick={retirer} disabled={quantite === 0}>
