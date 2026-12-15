@@ -1,30 +1,33 @@
-import { useState } from 'react';
 import { formaterPrix } from '../utils/menu.js';
 
-function CartePlat({ plat }) {
+function CartePlat({ plat, quantite, onChangerQuantite }) {
 	const { nom, description, prix, vegetarien, epuise } = plat;
 
-	const [quantite, setQuantite] = useState(0);
-
 	function ajouter() {
-		setQuantite(quantite + 1);
+		onChangerQuantite(quantite + 1);
 	}
 
 	function retirer() {
 		if (quantite > 0) {
-			setQuantite(quantite - 1);
+			onChangerQuantite(quantite - 1);
 		}
 	}
 
 	return (
 		<article className={epuise ? 'carte epuise' : 'carte'}>
-			<h3>{nom}</h3>
-			<p>{description}</p>
-			<p>{formaterPrix(prix)}</p>
+			<div>
+				{vegetarien && (
+					<span className='badge-vegetarien'>Végétarien</span>
+				)}
 
-			{vegetarien && <span>Végétarien</span>}
-			<br />
-			{epuise && <span>Épuisé</span>}
+				{epuise && <span className='badge-epuise'>Épuisé</span>}
+			</div>
+
+			<h3>{nom}</h3>
+
+			<p>{description}</p>
+
+			<p>{formaterPrix(prix)}</p>
 
 			<div className='quantite'>
 				<button onClick={retirer} disabled={quantite === 0}>
